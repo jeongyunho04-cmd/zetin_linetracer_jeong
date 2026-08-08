@@ -1,0 +1,16 @@
+../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_tim.h:1124:22:LL_TIM_EnableCounter	1
+../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_tim.h:1135:22:LL_TIM_DisableCounter	1
+../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_tim.h:3182:22:LL_TIM_ClearFlag_UPDATE	1
+../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_tim.h:3457:22:LL_TIM_EnableIT_UPDATE	1
+../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_tim.h:3468:22:LL_TIM_DisableIT_UPDATE	1
+D:/linetracer/zetin_linetracer_jeong/External Library/Inc/custom_delay.h:20:22:Custom_Delay_us	2
+D:/linetracer/zetin_linetracer_jeong/External Library/Inc/custom_delay.h:28:22:Custom_Delay_ms	1
+D:/linetracer/zetin_linetracer_jeong/External Library/Inc/custom_gpio.h:54:20:Custom_GPIO_Set_t	2
+../Main/Src/motor.c:38:10:Motor_Get_Steps	1
+../Main/Src/motor.c:43:6:Motor_Reset_Steps	1
+../Main/Src/motor.c:48:6:Motor_Start	1
+../Main/Src/motor.c:56:6:Motor_Stop	2
+../Main/Src/motor.c:68:6:Motor_L_TIM3_IRQ	2
+../Main/Src/motor.c:81:6:Motor_R_TIM4_IRQ	2
+../Main/Src/motor.c:94:6:Motor_Test_Phase	7
+../Main/Src/motor.c:137:6:Motor_Test_Velocity	6
